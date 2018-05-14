@@ -1,6 +1,6 @@
-# Excelero NVMesh Shell
+# nvmesh-shell
 ## Introduction
-The Excelero NVMesh Shell is a CLI tool providing a regular CLI tool program which can be used for writing OS shell scripts, e.g. bash shell scripts, or one-liners.  
+The nvmesh-shell tool is an open source and free cli tool providing a regular cli tool/program which can be used for writing OS shell scripts, e.g. bash shell scripts, or one-liners.  
 Additionally, it also offers an interactive shell interface by itself.  
 All subcommands are available any way you decide to use it.
 
