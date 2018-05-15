@@ -1,3 +1,4 @@
+# The `add` subcommand
 usage: add [-h] [-s SERVER [SERVER ...]] [{hosts}]
 
 The 'add' sub-command will let you add nvmesh objects to your cluster or
