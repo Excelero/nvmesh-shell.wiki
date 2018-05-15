@@ -5,4 +5,6 @@ Additionally, it also offers an interactive shell interface by itself.
 All subcommands are available any way you decide to use it.
 
 ## Features and Functionality
-### [The `list` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/The-list-subcommand)
+### [The `list` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'list'-sub-command)
+### [The `add` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'add'-sub-command)
+### [The `delete` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'add'-sub-command)
