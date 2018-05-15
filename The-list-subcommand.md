@@ -5,6 +5,14 @@ usage: list [-h] [-a] [-c CLASSES [CLASSES ...]] [-d] [-j]
             [-p VPGS [VPGS ...]]
             [{cluster,targets,clients,volumes,manager,sshuser,apiuser,vpgs,driveclasses,targetclasses}]
 
+List and view specific Nvmesh objects and its properties. The 'list sub-command 
+allows output in a table, tabulator separated value or JSON format. 
+By default it will list all the objects and their properties in the cluster. 
+E.g 'list targets' will list all targets.
+In case you want to see the properties of only one or just a few you need to use the '-s' or '--server' option to
+specify single or a list of servers/targets. 
+E.g. 'list targets -s target1 target2 '
+
 positional arguments:
   {cluster,targets,clients,volumes,manager,sshuser,apiuser,vpgs,driveclasses,targetclasses}
                         Define/specify the NVMesh object you want to list or
@@ -24,7 +32,8 @@ optional arguments:
                         list of servers.
   -t, --tsv             Format output as tabulator separated values.
   -v VOLUMES [VOLUMES ...], --volumes VOLUMES [VOLUMES ...]
-                        View a single volume or a list of volumes.
+                        View a single NVMesh volume or a list of volumes.
   -p VPGS [VPGS ...], --vpgs VPGS [VPGS ...]
-                        View a single or a list of volume provisioning groups.
+                        View a single or a list of NVMesh volume provisioning
+                        groups.
 ```
