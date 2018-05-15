@@ -7,6 +7,7 @@ All subcommands are available any way you decide to use it.
 ## Features and Functionality
 ### [The `list` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'list'-sub-command)
 ### [The `add` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'add'-sub-command)
+### [The `delete` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'delete'-sub-command)
 ### [The `check` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'check'-sub-command)
 ### [The `stop` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'stop'-sub-command)
 ### [The `start` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'start'-sub-command)
