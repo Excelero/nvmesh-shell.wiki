@@ -1,4 +1,5 @@
 ### The `delete` sub-command
+```
 usage: delete [-h] [-s SERVER [SERVER ...]] [{hosts}]
 
 The 'delete' sub-command will let you delete nvmesh objects in your cluster or
@@ -12,3 +13,4 @@ optional arguments:
   -h, --help            show this help message and exit
   -s SERVER [SERVER ...], --server SERVER [SERVER ...]
                         Specify a single server or a list of servers.
+```
