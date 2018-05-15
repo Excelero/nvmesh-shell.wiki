@@ -1,1 +1,1 @@
-# The `check` sub-command
+### The `check` sub-command
