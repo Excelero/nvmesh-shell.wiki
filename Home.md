@@ -14,3 +14,4 @@ All subcommands are available any way you decide to use it.
 ### [The `restart` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'restart'-sub-command)
 ### [The `define` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'define'-sub-command)
 ### [The `license` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'license'-sub-command)
+### [The `runcmd` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'runcmd'-sub-command)
