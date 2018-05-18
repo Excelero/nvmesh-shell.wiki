@@ -1,4 +1,4 @@
-### The runcmd sub-command
+### The 'runcmd' sub-command
 ```
 usage: runcmd [-h] -c COMMAND [COMMAND ...] [-p]
               [{clients,targets,managers,cluster}]
