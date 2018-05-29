@@ -30,10 +30,11 @@ optional arguments:
   -s SERVERS [SERVERS ...], --servers SERVERS [SERVERS ...]
                         List or view NVMesh objects of a single server or a
                         list of servers.
+  -S, --short-names     Show short hostnames in the console output.
+
   -t, --tsv             Format output as tabulator separated values.
   -v VOLUMES [VOLUMES ...], --volumes VOLUMES [VOLUMES ...]
                         View a single NVMesh volume or a list of volumes.
   -p VPGS [VPGS ...], --vpgs VPGS [VPGS ...]
-                        View a single or a list of NVMesh volume provisioning
-                        groups.
+                        View a single or a list of NVMesh volume provisioning groups.
 ```
