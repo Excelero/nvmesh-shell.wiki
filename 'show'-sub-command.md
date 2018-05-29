@@ -1,4 +1,4 @@
-### The `list` subcommand
+### The `show` subcommand
 ```
 usage: list [-h] [-a] [-c CLASSES [CLASSES ...]] [-d] [-j]
             [-s SERVERS [SERVERS ...]] [-t] [-v VOLUMES [VOLUMES ...]]
