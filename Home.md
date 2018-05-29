@@ -4,6 +4,10 @@ The nvmesh-shell tool is an open source and free cli tool providing a regular cl
 Additionally, it also offers an interactive shell interface by itself.  
 All subcommands are available any way you decide to use it.
 
+To get started and see to see a list of supported subcommands type: `help`
+
+To see more details and the help for a specific subcommand type: `help <subcommand>`
+
 ## Features and Functionality
 ### [The `show` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'show'-sub-command)
 ### [The `add` subcommand](https://github.com/Excelero/nvmesh-shell/wiki/'add'-sub-command)
