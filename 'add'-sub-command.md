@@ -15,7 +15,8 @@ entries to your nvmesh-shell environment while 'add volume' will create and
 add a new volume to the NVMesh cluster.
 
 positional arguments:
-  {hosts,volume}        Add hosts to this shell environment or add/create new volumes to the NVMesh cluster 
+  {hosts,volume}        Add hosts to this shell environment or add/create
+                        new volumes to the NVMesh cluster 
 
 optional arguments:
   -h, --help            show this help message and exit
