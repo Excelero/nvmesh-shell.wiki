@@ -6,3 +6,7 @@
 
 #### Delete all the volumes in an NVMesh cluster where the volume name contains "test"
 ```# for volume in $(nvmesh-shell show volumes -t | grep test | awk '{ print $1}'); do nvmesh-shell delete volume -v $volume; done```
+
+#### Lists of NVMesh shell objects as arguments
+Lists of objects being used as arguments for subcommands are all space separated for all subcommands.
+Example: `testssh -s server1 server2 server3`
