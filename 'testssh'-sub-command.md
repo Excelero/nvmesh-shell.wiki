@@ -10,4 +10,4 @@ optional arguments:
   -s SERVER [SERVER ...], --server SERVER [SERVER ...]
                         Specify a server or a list of servers and/or hosts
 ```
-Example: `testssh` will test the SSH connection from your nvmesh-shell client to all the target, clients and mangers.
+Example: `testssh` will test the SSH connection from your nvmesh-shell client to all the target, clients and managers.
