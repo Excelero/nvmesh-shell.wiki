@@ -1,4 +1,4 @@
-###The `testssh` subcommand
+### The `testssh` subcommand
 ```
 usage: testssh [-h] [-s SERVER [SERVER ...]]
 
